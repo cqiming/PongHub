@@ -88,7 +88,7 @@
 </head>
 <body>
     <div class="container">
-        <img src="/static/logo.png" alt="Service Status Report" class="logo-img">
+        <!-- img src="/static/logo.png" alt="Service Status Report" class="logo-img" -->
         <div class="update-time">Last Updated: {{.UpdateTime}}</div>
         {{range $ServiceReport := .ReportResult}}
         <div class="service-block">
@@ -208,7 +208,6 @@
     </div>
 </body>
 <footer class="footer">
-    Want to build your own service monitoring site?<br>
-    <a href="https://github.com/WCY-dt/ponghub" target="_blank" rel="noopener" class="footer-link">Visit the GitHub repo</a> and join us!
+    Published by <a href="https://github.com/cqm-studio" target="_blank" rel="noopener" class="footer-link">cqm-studio</a> and <a href="https://github.com/cqm-OJ-dev" target="_blank" rel="noopener" class="footer-link">cqm-OJ-dev</a>.
 </footer>
 </html>
