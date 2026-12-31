@@ -6,7 +6,6 @@ services:
   - name: "Services"
     endpoints:
       - url: "https://judge.cqiming.com"
-        method: "OPTIONS"
 
 notifications:
   enabled: false
