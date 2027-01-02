@@ -1,0 +1,249 @@
+{
+  "Services": {
+    "service_history": [
+      {
+        "time": "2026-12-31T12:55:49Z",
+        "status": "none"
+      },
+      {
+        "time": "2026-12-31T13:32:27Z",
+        "status": "all"
+      },
+      {
+        "time": "2026-12-31T17:53:17Z",
+        "status": "all"
+      },
+      {
+        "time": "2026-12-31T21:58:28Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-01T02:31:38Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-01T10:07:57Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-01T18:09:35Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-01T23:31:41Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-02T03:39:11Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-02T10:52:26Z",
+        "status": "all"
+      }
+    ],
+    "endpoints": {
+      "https://judge.cqiming.com": [
+        {
+          "time": "2026-12-31T12:55:49Z",
+          "status": "none"
+        },
+        {
+          "time": "2026-12-31T13:32:27Z",
+          "status": "all",
+          "response_time": 116
+        },
+        {
+          "time": "2026-12-31T17:53:18Z",
+          "status": "all",
+          "response_time": 66
+        },
+        {
+          "time": "2026-12-31T21:58:28Z",
+          "status": "all",
+          "response_time": 36
+        },
+        {
+          "time": "2027-01-01T02:31:38Z",
+          "status": "all",
+          "response_time": 52
+        },
+        {
+          "time": "2027-01-01T10:07:57Z",
+          "status": "all",
+          "response_time": 67
+        },
+        {
+          "time": "2027-01-01T18:09:35Z",
+          "status": "all",
+          "response_time": 42
+        },
+        {
+          "time": "2027-01-01T23:31:41Z",
+          "status": "all",
+          "response_time": 68
+        },
+        {
+          "time": "2027-01-02T03:39:11Z",
+          "status": "all",
+          "response_time": 51
+        },
+        {
+          "time": "2027-01-02T10:52:26Z",
+          "status": "all",
+          "response_time": 64
+        }
+      ]
+    }
+  },
+  "Sites": {
+    "service_history": [
+      {
+        "time": "2026-12-31T12:55:46Z",
+        "status": "all"
+      },
+      {
+        "time": "2026-12-31T13:32:24Z",
+        "status": "all"
+      },
+      {
+        "time": "2026-12-31T17:53:14Z",
+        "status": "all"
+      },
+      {
+        "time": "2026-12-31T21:58:26Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-01T02:31:37Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-01T10:07:54Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-01T18:09:32Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-01T23:31:38Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-02T03:39:08Z",
+        "status": "all"
+      },
+      {
+        "time": "2027-01-02T10:52:23Z",
+        "status": "all"
+      }
+    ],
+    "endpoints": {
+      "https://beta.oj.cqiming.com": [
+        {
+          "time": "2026-12-31T12:55:48Z",
+          "status": "all",
+          "response_time": 667
+        },
+        {
+          "time": "2026-12-31T13:32:26Z",
+          "status": "all",
+          "response_time": 581
+        },
+        {
+          "time": "2026-12-31T17:53:16Z",
+          "status": "all",
+          "response_time": 1511
+        },
+        {
+          "time": "2026-12-31T21:58:28Z",
+          "status": "all",
+          "response_time": 503
+        },
+        {
+          "time": "2027-01-01T02:31:37Z",
+          "status": "all",
+          "response_time": 642
+        },
+        {
+          "time": "2027-01-01T10:07:56Z",
+          "status": "all",
+          "response_time": 635
+        },
+        {
+          "time": "2027-01-01T18:09:34Z",
+          "status": "all",
+          "response_time": 542
+        },
+        {
+          "time": "2027-01-01T23:31:40Z",
+          "status": "all",
+          "response_time": 644
+        },
+        {
+          "time": "2027-01-02T03:39:10Z",
+          "status": "all",
+          "response_time": 536
+        },
+        {
+          "time": "2027-01-02T10:52:25Z",
+          "status": "all",
+          "response_time": 479
+        }
+      ],
+      "https://oj.cqiming.com": [
+        {
+          "time": "2026-12-31T12:55:47Z",
+          "status": "all",
+          "response_time": 750
+        },
+        {
+          "time": "2026-12-31T13:32:25Z",
+          "status": "all",
+          "response_time": 580
+        },
+        {
+          "time": "2026-12-31T17:53:15Z",
+          "status": "all",
+          "response_time": 859
+        },
+        {
+          "time": "2026-12-31T21:58:27Z",
+          "status": "all",
+          "response_time": 492
+        },
+        {
+          "time": "2027-01-01T02:31:37Z",
+          "status": "all",
+          "response_time": 89
+        },
+        {
+          "time": "2027-01-01T10:07:55Z",
+          "status": "all",
+          "response_time": 596
+        },
+        {
+          "time": "2027-01-01T18:09:33Z",
+          "status": "all",
+          "response_time": 673
+        },
+        {
+          "time": "2027-01-01T23:31:39Z",
+          "status": "all",
+          "response_time": 686
+        },
+        {
+          "time": "2027-01-02T03:39:09Z",
+          "status": "all",
+          "response_time": 670
+        },
+        {
+          "time": "2027-01-02T10:52:24Z",
+          "status": "all",
+          "response_time": 503
+        }
+      ]
+    }
+  }
+}
